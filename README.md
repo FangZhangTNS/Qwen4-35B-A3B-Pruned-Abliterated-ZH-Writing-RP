@@ -1,8 +1,12 @@
 # Qwen4-35B-A3B-Pruned-Abliterated-ZH-Writing-RP
 
-> [English Track (EN)](https://github.com/FangZhangTNS/Qwen4-35B-A3B-Pruned-Abliterated-EN-Writing-RP) | [魔搭 ModelScope（国内免梯子）](https://modelscope.cn/models/FangZhangTNS/Qwen4-35B-A3B-ZH-Writing-RP-GGUF) | [Hugging Face GGUF](https://huggingface.co/FangZhangTNS/Qwen4-35B-A3B-Pruned-Abliterated-ZH-Writing-RP-GGUF) | [HF-Mirror 国内镜像](https://hf-mirror.com/FangZhangTNS/Qwen4-35B-A3B-Pruned-Abliterated-ZH-Writing-RP-GGUF) | [GitHub 仓库](https://github.com/FangZhangTNS/Qwen4-35B-A3B-Pruned-Abliterated-ZH-Writing-RP)
+> [English Overview (README_EN.md)](README_EN.md) | [English Track (EN)](https://github.com/FangZhangTNS/Qwen4-35B-A3B-Pruned-Abliterated-EN-Writing-RP) | [系列模型合集 (HF Collection)](https://huggingface.co/collections/FangZhangTNS/qwen4-35b-a3b-pruned-writing-and-rp-16g-24g-32g8g-6b1de9b398d9f84219c4c726) | [魔搭 ModelScope（国内免梯子）](https://modelscope.cn/models/FangZhangTNS/Qwen4-35B-A3B-ZH-Writing-RP-GGUF) | [Hugging Face GGUF](https://huggingface.co/FangZhangTNS/Qwen4-35B-A3B-Pruned-Abliterated-ZH-Writing-RP-GGUF) | [HF-Mirror 国内镜像](https://hf-mirror.com/FangZhangTNS/Qwen4-35B-A3B-Pruned-Abliterated-ZH-Writing-RP-GGUF) | [GitHub 仓库](https://github.com/FangZhangTNS/Qwen4-35B-A3B-Pruned-Abliterated-ZH-Writing-RP)
+
+![Qwen4-35B-A3B-k160 中文写作与角色扮演剪枝版总览实测](assets/overview_zh.png)
 
 面向 **16G+8G / 24G+8G / 32G+8G 家用游戏主机** 打造的 **Qwen4-35B-A3B 中文文学写作与角色扮演（SillyTavern）去审查剪枝版**。本发布采取**权重与使用方案开源、剪枝工艺与评测集闭源**策略，重点提供各硬件档位在 **单并发、`--kv k8v4`、零专家落盘（0 SSD 换出）** 约束下的实测最大上下文容量、吞吐速度与推荐启动参数。
+
+> 若本机内存达 **32G–64G+** 且希望运行更大规模的姊妹系列，可参考同作者的 [Qwen3.8-Flash-Next REAP V2 中文轨](https://github.com/FangZhangTNS/Qwen3.8-Flash-Next-REAP-Pruned-Abliterated-ZH-Writing-RP-V2)。
 
 ---
 
