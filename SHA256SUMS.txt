@@ -1,0 +1,4 @@
+fc38ca66f9812a3c3962bb8107955bd1e48177a82c8b569bd5e7a2a0c70f6434  Huihui-Qwen4-35B-A3B-abliterated-V44-ZH-k160-Q4_K_M-00001-of-00002.gguf
+acf6ca59b3ebb383c9c166f130e1582c1f569fbef891cb4a484fd283beb1b96d  Huihui-Qwen4-35B-A3B-abliterated-V44-ZH-k160-Q3_K_M-00001-of-00002.gguf
+ba7b81e4ee53e260f81c2d85a48acc4ee0c27c92d7cdd7df4e256eca2598f691  Qwen4-35B-A3B-PLE-IQ4_NL-00002-of-00002.gguf
+96f09f67b267d8cfd685e50f1c010819e291df0ed4ea37167f70225294dd5d27  expert-profile-zh-k160.bin

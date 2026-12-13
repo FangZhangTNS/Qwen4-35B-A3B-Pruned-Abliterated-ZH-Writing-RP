@@ -1,0 +1,10 @@
+Qwen4-35B-A3B-Pruned-Abliterated (ZH / EN Writing & RP)
+Copyright (c) 2026 FangZhangTNS
+
+Licensed under the Apache License, Version 2.0 (the "License").
+You may obtain a copy of the License in the LICENSE file of this repository.
+
+Upstream Attributions:
+- Base Architecture & Pretrained Model: Qwen/Qwen4-35B-A3B (Apache-2.0)
+- Abliterated Checkpoint: huihui-ai/Huihui-Qwen4-35B-A3B-abliterated (Apache-2.0)
+- Optional Speculative Drafter (referenced, not redistributed): RadixArk/Qwen4-35B-A3B-Dflash2 (Apache-2.0)
