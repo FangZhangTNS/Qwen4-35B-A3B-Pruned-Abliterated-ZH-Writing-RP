@@ -1,6 +1,6 @@
 # Qwen4-35B-A3B-Pruned-Abliterated-ZH-Writing-RP (English Overview)
 
-> [中文完整说明 (README.md)](README.md) | [Dedicated English Track (EN)](https://github.com/FangZhangTNS/Qwen4-35B-A3B-Pruned-Abliterated-EN-Writing-RP) | [HF Series Collection](https://huggingface.co/collections/FangZhangTNS/qwen4-35b-a3b-pruned-writing-and-rp-16g-24g-32g8g-6b1de9b398d9f84219c4c726) | [Hugging Face GGUF](https://huggingface.co/FangZhangTNS/Qwen4-35B-A3B-Pruned-Abliterated-ZH-Writing-RP-GGUF) | [ModelScope Mirror](https://modelscope.cn/models/FangZhangTNS/Qwen4-35B-A3B-ZH-Writing-RP-GGUF) | [HF-Mirror](https://hf-mirror.com/FangZhangTNS/Qwen4-35B-A3B-Pruned-Abliterated-ZH-Writing-RP-GGUF)
+> [中文完整说明 (README.md)](README.md) | [Dedicated English Track (EN)](https://github.com/FangZhangTNS/Qwen4-35B-A3B-Pruned-Abliterated-EN-Writing-RP) | [HF Series Collection](https://huggingface.co/collections/FangZhangTNS/qwen4-35b-a3b-pruned-writing-and-rp-16g-24g-32g8g-6b1de9b398d9f84219c4c726) | [Hugging Face GGUF](https://huggingface.co/FangZhangTNS/Qwen4-35B-A3B-Pruned-Abliterated-ZH-Writing-RP-GGUF) | [HF-Mirror (China Direct)](https://hf-mirror.com/FangZhangTNS/Qwen4-35B-A3B-Pruned-Abliterated-ZH-Writing-RP-GGUF) | [ModelScope (Shared PLE Only)](https://modelscope.cn/models/FangZhangTNS/Qwen4-35B-A3B-ZH-Writing-RP-GGUF)
 
 ![Qwen4-35B-A3B-k160 ZH Writing and RP Benchmark Overview](assets/overview_zh.png)
 
@@ -23,9 +23,9 @@ If you want English creative writing and roleplay, please use the dedicated [Eng
 
 See [README.md](README.md) for full Strata `q4_lite` and `llama.cpp` launch commands, SHA-256 checksums, and sampling guidelines.
 
-- **Hugging Face GGUF**: https://huggingface.co/FangZhangTNS/Qwen4-35B-A3B-Pruned-Abliterated-ZH-Writing-RP-GGUF
-- **ModelScope (China direct)**: https://modelscope.cn/models/FangZhangTNS/Qwen4-35B-A3B-ZH-Writing-RP-GGUF
-- **HF-Mirror**: https://hf-mirror.com/FangZhangTNS/Qwen4-35B-A3B-Pruned-Abliterated-ZH-Writing-RP-GGUF
+- **Hugging Face GGUF (All Weights)**: https://huggingface.co/FangZhangTNS/Qwen4-35B-A3B-Pruned-Abliterated-ZH-Writing-RP-GGUF
+- **HF-Mirror (China Direct, All Weights)**: https://hf-mirror.com/FangZhangTNS/Qwen4-35B-A3B-Pruned-Abliterated-ZH-Writing-RP-GGUF
+- **ModelScope (Shared PLE Shard & Profile Only)**: https://modelscope.cn/models/FangZhangTNS/Qwen4-35B-A3B-ZH-Writing-RP-GGUF
 - **Series Collection**: https://huggingface.co/collections/FangZhangTNS/qwen4-35b-a3b-pruned-writing-and-rp-16g-24g-32g8g-6b1de9b398d9f84219c4c726
 
 ## License

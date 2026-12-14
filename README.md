@@ -1,6 +1,6 @@
 # Qwen4-35B-A3B-Pruned-Abliterated-ZH-Writing-RP
 
-> [English Overview (README_EN.md)](README_EN.md) | [English Track (EN)](https://github.com/FangZhangTNS/Qwen4-35B-A3B-Pruned-Abliterated-EN-Writing-RP) | [系列模型合集 (HF Collection)](https://huggingface.co/collections/FangZhangTNS/qwen4-35b-a3b-pruned-writing-and-rp-16g-24g-32g8g-6b1de9b398d9f84219c4c726) | [魔搭 ModelScope（国内免梯子）](https://modelscope.cn/models/FangZhangTNS/Qwen4-35B-A3B-ZH-Writing-RP-GGUF) | [Hugging Face GGUF](https://huggingface.co/FangZhangTNS/Qwen4-35B-A3B-Pruned-Abliterated-ZH-Writing-RP-GGUF) | [HF-Mirror 国内镜像](https://hf-mirror.com/FangZhangTNS/Qwen4-35B-A3B-Pruned-Abliterated-ZH-Writing-RP-GGUF) | [GitHub 仓库](https://github.com/FangZhangTNS/Qwen4-35B-A3B-Pruned-Abliterated-ZH-Writing-RP)
+> [English Overview (README_EN.md)](README_EN.md) | [English Track (EN)](https://github.com/FangZhangTNS/Qwen4-35B-A3B-Pruned-Abliterated-EN-Writing-RP) | [系列模型合集 (HF Collection)](https://huggingface.co/collections/FangZhangTNS/qwen4-35b-a3b-pruned-writing-and-rp-16g-24g-32g8g-6b1de9b398d9f84219c4c726) | [HF-Mirror 国内镜像（国内首选）](https://hf-mirror.com/FangZhangTNS/Qwen4-35B-A3B-Pruned-Abliterated-ZH-Writing-RP-GGUF) | [Hugging Face GGUF](https://huggingface.co/FangZhangTNS/Qwen4-35B-A3B-Pruned-Abliterated-ZH-Writing-RP-GGUF) | [魔搭 ModelScope（仅共享 PLE）](https://modelscope.cn/models/FangZhangTNS/Qwen4-35B-A3B-ZH-Writing-RP-GGUF) | [GitHub 仓库](https://github.com/FangZhangTNS/Qwen4-35B-A3B-Pruned-Abliterated-ZH-Writing-RP)
 
 ![Qwen4-35B-A3B-k160 中文写作与角色扮演剪枝版总览实测](assets/overview_zh.png)
 
@@ -71,9 +71,9 @@
 
 ## 模型文件与 SHA-256 校验表
 
-- **魔搭 ModelScope（国内首选，免梯子）**：https://modelscope.cn/models/FangZhangTNS/Qwen4-35B-A3B-ZH-Writing-RP-GGUF
-- **HF-Mirror（国内镜像）**：https://hf-mirror.com/FangZhangTNS/Qwen4-35B-A3B-Pruned-Abliterated-ZH-Writing-RP-GGUF
-- **Hugging Face**：https://huggingface.co/FangZhangTNS/Qwen4-35B-A3B-Pruned-Abliterated-ZH-Writing-RP-GGUF
+- **HF-Mirror（国内首选，免梯子，含全部权重）**：https://hf-mirror.com/FangZhangTNS/Qwen4-35B-A3B-Pruned-Abliterated-ZH-Writing-RP-GGUF
+- **Hugging Face（海外直连，含全部权重）**：https://huggingface.co/FangZhangTNS/Qwen4-35B-A3B-Pruned-Abliterated-ZH-Writing-RP-GGUF
+- **魔搭 ModelScope（仅托管共享 PLE 分片与热度表，不含 Q4/Q3 中文核心权重）**：https://modelscope.cn/models/FangZhangTNS/Qwen4-35B-A3B-ZH-Writing-RP-GGUF
 
 | 文件用途 | 文件名 | 大小 | SHA-256 |
 | --- | --- | ---: | --- |
@@ -151,7 +151,7 @@ llama-server   -m ./Huihui-Qwen4-35B-A3B-abliterated-V44-ZH-k160-Q4_K_M-00001-of
    - 24G+8G：选 ZH-k160-Q4_K_M（14.08 GiB）+ 共享 PLE（10.73 GiB），262K + --kv k8v4 --kv-resident 20480 + DFlash2
    - 32G+8G：选 ZH-k160-Q4_K_M（14.08 GiB）+ 共享 PLE（10.73 GiB），512K + --kv k8v4 --kv-resident 20480 + DFlash2（不要在 8G 卡开 1M）
    - 16G+ 显存：选 ZH-k160-Q4_K_M，262K/512K + DFlash2
-4. 列出魔搭（国内首选）、HF-Mirror、Hugging Face 链接及 SHA-256，征求我确认后再下载（支持我自行用 IDM/aria2 下载或你用 aria2c -x 16 多线程下载）。
+4. 列出 HF-Mirror（国内免梯子首选，含全部权重）、Hugging Face、魔搭（仅共享 PLE 分片与热度表）链接及 SHA-256，征求我确认后再下载（支持我自行用 IDM/aria2 下载或你用 aria2c -x 16 多线程下载）。
 5. 核对 SHA-256，执行 qwen4_split_gguf.py 与 iq_pack.py，配置 Strata 并跑一次中文写作冒烟测试，汇报预填充与解码速度、显存与内存占用以及接入 SillyTavern 的地址。
 ```
 
